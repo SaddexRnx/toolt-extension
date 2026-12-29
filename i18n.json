@@ -110,7 +110,7 @@
 "b_notwhite":["The background isn’t white.", "Le fond n’est pas blanc.", "الخلفية ليست بيضاء."],
 "b_dark":["The background is too dark.", "Le fond est trop sombre.", "الخلفية داكنة جدًا."],
 "b_iswhite":["France refuses white. The background must be light grey or light blue.", "La France refuse le blanc. Le fond doit être gris clair ou bleu clair.", "فرنسا ترفض الخلفية البيضاء. يجب أن تكون رمادية أو زرقاء فاتحة."],
-"b_fix":["Official photos can’t be edited: take a new one.", "Une photo officielle ne se retouche pas : reprenez-la.", "الصور الرسمية لا تُعدَّل: التقط صورة جديدة."],
+"b_fix":["To_olT doesn’t edit official photos: take a new one.", "To_olT ne retouche pas les photos officielles : reprenez-la.", "لا يعدّل To_olT الصور الرسمية: التقط صورة جديدة."],
 "fixtext":["Fix anything it got wrong", "Corrigez les erreurs s’il y en a", "صحّح الأخطاء إن وُجدت"],
 "reading":["Reading the text", "Lecture du texte", "جارٍ قراءة النص"],
 "textcopied":["Text copied. Paste it anywhere.", "Texte copié. Collez-le où vous voulez.", "تم نسخ النص. الصقه أينما تريد."],
