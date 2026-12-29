@@ -11,7 +11,7 @@
 
 <p><b>Clic droit sur une image ou un PDF pour le modifier, sans l’envoyer nulle part.</b></p>
 
-<p><a href="https://toolt.sdxrnx.xyz/extension"><b>Télécharger l’extension</b></a> &nbsp;|&nbsp; <a href="https://toolt.sdxrnx.xyz">Ouvrir le site To_olT</a></p>
+<p><a href="https://toolt.sdxrnx.xyz/extension"><b>Télécharger l’extension</b></a> &nbsp;|&nbsp; <a href="https://toolt.sdxrnx.xyz">Ouvrir le site To_olT</a> &nbsp;|&nbsp; <a href="https://github.com/SaddexRnx/toolt">Code du site</a></p>
 
 </div>
 

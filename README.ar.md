@@ -11,7 +11,7 @@
 
 <p><b>انقر بالزر الأيمن على صورة أو PDF وعدّله دون رفعه إلى أي مكان.</b></p>
 
-<p><a href="https://toolt.sdxrnx.xyz/extension"><b>تحميل الإضافة</b></a> &nbsp;|&nbsp; <a href="https://toolt.sdxrnx.xyz">فتح موقع To_olT</a></p>
+<p><a href="https://toolt.sdxrnx.xyz/extension"><b>تحميل الإضافة</b></a> &nbsp;|&nbsp; <a href="https://toolt.sdxrnx.xyz">فتح موقع To_olT</a> &nbsp;|&nbsp; <a href="https://github.com/SaddexRnx/toolt">كود الموقع</a></p>
 
 </div>
 

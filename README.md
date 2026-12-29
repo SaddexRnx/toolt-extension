@@ -11,7 +11,7 @@
 
 <p><b>Right-click a picture or a PDF and change it, without uploading it.</b></p>
 
-<p><a href="https://toolt.sdxrnx.xyz/extension"><b>Download the extension</b></a> &nbsp;|&nbsp; <a href="https://toolt.sdxrnx.xyz">Open the To_olT website</a></p>
+<p><a href="https://toolt.sdxrnx.xyz/extension"><b>Download the extension</b></a> &nbsp;|&nbsp; <a href="https://toolt.sdxrnx.xyz">Open the To_olT website</a> &nbsp;|&nbsp; <a href="https://github.com/SaddexRnx/toolt">Website code</a></p>
 
 </div>
 
