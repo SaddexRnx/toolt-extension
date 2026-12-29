@@ -29,6 +29,10 @@
 
 <p align="center"><img src="docs/menu.webp" width="49%" alt=""> <img src="docs/pdf.webp" width="49%" alt=""></p>
 
+## الجديد في 1.0.1
+
+الملفات المحفوظة تحافظ على جودتها: الحفظ بالصيغة نفسها يعطيك الملف الأصلي كما هو، وWebP وPDF بلا أي فقدان، وJPG يبقى واضحًا، وحواف إزالة الخلفية أنظف. [كل التغييرات](CHANGELOG.md).
+
 ## التثبيت
 
 1. حمّل الملف المضغوط من **[toolt.sdxrnx.xyz/extension](https://toolt.sdxrnx.xyz/extension)** ثم فك ضغطه.

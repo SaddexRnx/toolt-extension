@@ -27,6 +27,10 @@ Voici l’extension Chrome de **[To_olT](https://toolt.sdxrnx.xyz)**, mon site g
 
 <p align="center"><img src="docs/menu.webp" width="49%" alt=""> <img src="docs/pdf.webp" width="49%" alt=""></p>
 
+## Nouveautés de la 1.0.1
+
+Les fichiers gardent leur qualité : le même format rend l’original exact, WebP et PDF ne perdent rien, le JPG reste net et les détourages ont des bords plus propres. [Voir tous les changements](CHANGELOG.md).
+
 ## Installation
 
 1. Téléchargez le zip sur **[toolt.sdxrnx.xyz/extension](https://toolt.sdxrnx.xyz/extension)** et décompressez-le.

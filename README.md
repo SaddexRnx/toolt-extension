@@ -27,6 +27,10 @@ This is the Chrome extension of **[To_olT](https://toolt.sdxrnx.xyz)**, my free 
 
 <p align="center"><img src="docs/menu.webp" width="49%" alt=""> <img src="docs/pdf.webp" width="49%" alt=""></p>
 
+## What's new in 1.0.1
+
+Saved files keep their quality: the same format gives you the exact original, WebP and PDF lose nothing, JPG stays sharp, and cut-outs have cleaner edges. [See all changes](CHANGELOG.md).
+
 ## Install it
 
 1. Download the zip from **[toolt.sdxrnx.xyz/extension](https://toolt.sdxrnx.xyz/extension)** and unzip it.
