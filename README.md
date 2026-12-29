@@ -15,21 +15,25 @@
 
 </div>
 
-<p align="center"><img src="docs/background.webp" width="100%" alt="To_olT for Chrome"></p>
+<p align="center"><img src="docs/text.webp" width="100%" alt="To_olT for Chrome"></p>
 
 This is the Chrome extension of **[To_olT](https://toolt.sdxrnx.xyz)**, my free website with 175 file tools. The website does everything on one page. The extension brings the jobs you need most to the right-click menu, so you don't have to save a file first.
 
 ## What it does
 
-- **Pictures:** save as JPG, PNG, WebP or PDF, fit under a size (100 KB, 200 KB or your own), remove the background, change width and height.
-- **PDFs:** make smaller, turn pages into pictures, keep some pages, get the text.
+- **Pictures:** save as JPG, PNG, WebP or PDF, fit under a size (100 KB, 200 KB or your own), change width and height.
+- **Background:** remove it, make it white or any colour, or turn a product into a square shop picture with your logo.
+- **ID photo:** cuts a photo to the size asked for by Algeria, France and the USA, checks it, and can make a sheet to print. Official photos are only cut, never edited.
+- **Copy text:** reads the text in a picture or a scanned PDF, in Arabic, French and English.
+- **Hide:** cover a name, a number or a face for good before you send a picture.
+- **PDFs:** make smaller, turn pages into pictures, keep some pages, copy the text.
 - **Languages:** English, French and Arabic. It follows Chrome's language and dark mode.
 
-<p align="center"><img src="docs/menu.webp" width="49%" alt=""> <img src="docs/pdf.webp" width="49%" alt=""></p>
+<p align="center"><img src="docs/tools.webp" width="62%" alt=""> <img src="docs/menu.webp" width="36%" alt=""></p>
 
-## What's new in 1.0.1
+## What's new in 1.1
 
-Saved files keep their quality: the same format gives you the exact original, WebP and PDF lose nothing, JPG stays sharp, and cut-outs have cleaner edges. [See all changes](CHANGELOG.md).
+ID photo, copy text, hide private info and product photos, with a shorter right-click menu. [See all changes](CHANGELOG.md).
 
 ## Install it
 
@@ -42,7 +46,7 @@ It needs Chrome 118 or later on a computer. It is not in the Chrome Web Store ye
 
 ## Privacy
 
-Files are read from the site they are on and handled on your computer. Nothing is sent anywhere and there is no tracking. The background-removal model ships inside the extension. When a file sits on another site, Chrome asks you before To_olT may read it.
+Files are read from the site they are on and handled on your computer. Nothing is sent anywhere and there is no tracking. The models that remove backgrounds, read text and find faces ship inside the extension. Your logo, if you add one, stays on your computer. When a file sits on another site, Chrome asks you before To_olT may read it.
 
 ## Build it yourself
 

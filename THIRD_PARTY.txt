@@ -4,3 +4,6 @@ pdf-lib, MIT: https://github.com/Hopding/pdf-lib
 fflate, MIT: https://github.com/101arrowz/fflate
 ONNX Runtime Web (Microsoft), MIT: https://github.com/microsoft/onnxruntime
 IS-Net general-use model, MIT: https://huggingface.co/imgly/isnet-general-onnx (weights stored as int8, see model/pack.py)
+Tesseract.js and its Arabic data, Apache 2.0: https://github.com/naptha/tesseract.js, https://github.com/tesseract-ocr/tessdata_fast
+PP-OCRv5 line finder and Latin reader (PaddlePaddle), Apache 2.0: https://huggingface.co/PaddlePaddle
+YuNet face finder (OpenCV Zoo), MIT: https://huggingface.co/opencv/face_detection_yunet

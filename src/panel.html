@@ -40,8 +40,12 @@
 
     <main id="work" hidden>
       <section id="stage">
-        <img id="view" alt="" />
-        <div id="textview" tabindex="0" dir="auto" hidden></div>
+        <div id="frame">
+          <img id="view" alt="" />
+          <svg id="marks" aria-hidden="true" hidden></svg>
+          <div id="boxes" tabindex="0" role="application" data-label="hide_h" hidden></div>
+        </div>
+        <canvas id="cut" tabindex="0" role="img" data-label="moveit" hidden></canvas>
         <div id="busy" role="status" hidden><i></i><span></span></div>
       </section>
       <p id="file"><bdi id="fname"></bdi><span id="fmeta"></span></p>

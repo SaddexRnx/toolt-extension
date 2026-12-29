@@ -15,21 +15,25 @@
 
 </div>
 
-<p align="center"><img src="docs/background.webp" width="100%" alt="To_olT for Chrome"></p>
+<p align="center"><img src="docs/text.webp" width="100%" alt="To_olT for Chrome"></p>
 
 Voici l’extension Chrome de **[To_olT](https://toolt.sdxrnx.xyz)**, mon site gratuit de 175 outils pour fichiers. Le site fait tout sur une seule page. L’extension met les tâches les plus utiles dans le menu du clic droit, sans enregistrer le fichier d’abord.
 
 ## Ce qu’elle fait
 
-- **Images :** enregistrer en JPG, PNG, WebP ou PDF, passer sous un poids (100 Ko, 200 Ko ou le vôtre), enlever le fond, changer les dimensions.
-- **PDF :** alléger, transformer les pages en images, garder certaines pages, extraire le texte.
+- **Images :** enregistrer en JPG, PNG, WebP ou PDF, passer sous un poids (100 Ko, 200 Ko ou le vôtre), changer les dimensions.
+- **Fond :** l’enlever, le mettre en blanc ou en couleur, ou faire une image produit carrée avec votre logo.
+- **Photo d’identité :** recadre au format demandé par l’Algérie, la France et les États-Unis, vérifie la photo et peut faire une planche à imprimer. Une photo officielle est seulement recadrée, jamais retouchée.
+- **Copier le texte :** lit le texte d’une image ou d’un PDF scanné, en arabe, français et anglais.
+- **Masquer :** couvrir pour de bon un nom, un numéro ou un visage avant d’envoyer une image.
+- **PDF :** alléger, transformer les pages en images, garder certaines pages, copier le texte.
 - **Langues :** français, anglais et arabe. Elle suit la langue et le mode sombre de Chrome.
 
-<p align="center"><img src="docs/menu.webp" width="49%" alt=""> <img src="docs/pdf.webp" width="49%" alt=""></p>
+<p align="center"><img src="docs/tools.webp" width="62%" alt=""> <img src="docs/menu.webp" width="36%" alt=""></p>
 
-## Nouveautés de la 1.0.1
+## Nouveautés de la 1.1
 
-Les fichiers gardent leur qualité : le même format rend l’original exact, WebP et PDF ne perdent rien, le JPG reste net et les détourages ont des bords plus propres. [Voir tous les changements](CHANGELOG.md).
+Photo d’identité, copie de texte, masquage et photos produit, avec un menu plus court. [Voir tous les changements](CHANGELOG.md).
 
 ## Installation
 
@@ -42,7 +46,7 @@ Il faut Chrome 118 ou plus récent, sur ordinateur. L’extension n’est pas en
 
 ## Vie privée
 
-Les fichiers sont lus sur le site où ils se trouvent et traités sur votre ordinateur. Rien n’est envoyé et il n’y a aucun suivi. Le modèle qui enlève le fond est inclus dans l’extension. Si un fichier vient d’un autre site, Chrome vous demande votre accord avant que To_olT puisse le lire.
+Les fichiers sont lus sur le site où ils se trouvent et traités sur votre ordinateur. Rien n’est envoyé et il n’y a aucun suivi. Les modèles qui enlèvent le fond, lisent le texte et trouvent les visages sont inclus dans l’extension. Votre logo, si vous en ajoutez un, reste sur votre ordinateur. Si un fichier vient d’un autre site, Chrome vous demande votre accord avant que To_olT puisse le lire.
 
 ## La compiler vous-même
 

@@ -1,10 +1,7 @@
 const t = (k) => chrome.i18n.getMessage(k);
 
-const PICTURE = [
-  ["jpg", "m_jpg"], ["png", "m_png"], ["webp", "m_webp"], ["pdf", "m_pdf"], null,
-  ["bg", "m_bg"], ["small", "m_small"], ["size", "m_size"],
-];
-const PDF = [["pdfsmall", "m_small"], ["pictures", "m_pictures"], ["pages", "m_pages"], ["text", "m_text"]];
+const PICTURE = [["jpg", "m_jpg"], ["small", "m_small"], ["bg", "m_bg"], ["text", "m_copytext"], null, ["more", "m_more"]];
+const PDF = [["pdfsmall", "m_small"], ["pictures", "m_pictures"], ["pages", "m_pages"], ["text", "m_copytext"]];
 const PDF_URLS = ["pdf", "PDF"].flatMap((e) => [`*://*/*.${e}`, `*://*/*.${e}?*`, `*://*/*.${e}#*`]);
 
 chrome.runtime.onInstalled.addListener(() => {
