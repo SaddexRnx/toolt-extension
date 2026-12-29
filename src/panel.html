@@ -1,0 +1,66 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="color-scheme" content="light dark" />
+    <title>To_olT</title>
+    <link rel="stylesheet" href="panel.css" />
+  </head>
+  <body>
+    <header>
+      <svg class="mark" viewBox="8 12 84 76" aria-hidden="true"><path d="M12 16H88V32H46V84H30V32H12Z" /><rect x="54" y="68" width="34" height="16" /></svg>
+      <h1>To_olT</h1>
+      <button id="open" class="quiet" type="button"></button>
+      <input id="picker" type="file" accept="image/*,.pdf,application/pdf" hidden />
+    </header>
+
+    <main id="empty" hidden>
+      <svg class="demo" viewBox="0 0 240 150" aria-hidden="true">
+        <rect class="d-photo" x="6" y="10" width="150" height="112" rx="6" />
+        <circle class="d-sun" cx="118" cy="42" r="11" />
+        <path class="d-hill" d="M6 122V98l38-34 34 32 20-17 58 43Z" />
+        <rect class="d-menu" x="92" y="52" width="142" height="92" rx="7" />
+        <rect class="d-pick" x="98" y="96" width="130" height="20" rx="4" />
+        <path class="d-line" d="M108 70h58M108 86h74M108 130h48" />
+        <path class="d-line on" d="M108 106h66" />
+        <path class="d-cur" d="m178 104 0 26 6.5-6 5 10.5 5-2.3-4.8-10.2h8.7Z" />
+      </svg>
+      <h2 data-t="empty_h"></h2>
+      <p data-t="empty_p"></p>
+      <p class="soft" data-t="drop"></p>
+    </main>
+
+    <main id="ask" hidden>
+      <h2 id="ask-h"></h2>
+      <p data-t="allow_p"></p>
+      <button id="ask-one" class="go" type="button" data-t="allow_one"></button>
+      <button id="ask-all" class="plain" type="button" data-t="allow_all"></button>
+    </main>
+
+    <main id="work" hidden>
+      <section id="stage">
+        <img id="view" alt="" />
+        <div id="textview" tabindex="0" dir="auto" hidden></div>
+        <div id="busy" role="status" hidden><i></i><span></span></div>
+      </section>
+      <p id="file"><bdi id="fname"></bdi><span id="fmeta"></span></p>
+      <div id="tabs" role="tablist"></div>
+      <section id="opts" role="tabpanel"></section>
+      <button id="compare" type="button" data-t="compare" hidden></button>
+      <p id="note" role="status" hidden></p>
+    </main>
+
+    <footer id="foot" hidden>
+      <div id="bar" aria-hidden="true"><i></i></div>
+      <p id="sizes"><b id="newsize"></b> <span id="oldsize"></span><span id="gain"></span></p>
+      <div class="acts">
+        <button id="save" class="go" type="button"></button>
+        <button id="copy" class="plain" type="button" data-t="copy"></button>
+      </div>
+    </footer>
+    <p id="site"><span data-t="private"></span><a id="more" target="_blank" href="https://toolt.sdxrnx.xyz/" data-t="more"></a></p>
+    <div id="dropping" data-t="dropnow" hidden></div>
+    <script type="module" src="panel.js"></script>
+  </body>
+</html>
