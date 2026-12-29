@@ -53,6 +53,7 @@
 "was":["was $1","avant : $1","كان $1"],
 "pages_n":["$1 pages","$1 pages","$1 صفحة"],
 "page_1":["1 page","1 page","صفحة واحدة"],
+"same":["Saved exactly as it is, with no quality lost.","Enregistré tel quel, sans perte de qualité.","يُحفظ كما هو تمامًا دون أي فقدان للجودة."],
 "already":["It already fits, so it stays as it is.","Il passe déjà : rien à changer.","الحجم مناسب أصلًا، لذلك بقي كما هو."],
 "nogain":["This PDF is already as small as To_olT can make it.","Ce PDF est déjà au plus léger.","هذا الملف صغير أصلًا ولا يمكن تصغيره أكثر."],
 "shrunk":["To fit, the picture is now $1 pixels.","Pour passer, l’image fait maintenant $1 pixels.","ليناسب الحجم، أصبحت الصورة $1 بكسل."],

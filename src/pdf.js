@@ -73,7 +73,7 @@ export async function isSigned(p) {
     Object.values(await p.doc.getFieldObjects()).flat().some((f) => f.type === "signature" && f.value !== undefined && f.value !== null && f.value !== "");
 }
 
-const LEVELS = { light: [2200, 0.8], medium: [1500, 0.65], strong: [1000, 0.5] };
+const LEVELS = { light: [2400, 0.85], medium: [1700, 0.75], strong: [1100, 0.6] };
 
 async function inflate(bytes) {
   return new Uint8Array(await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate"))).arrayBuffer());

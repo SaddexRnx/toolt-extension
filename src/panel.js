@@ -1,4 +1,4 @@
-import { TYPES, convert, cutOut, draw, encode, findSubject, fitUnder, openPicture } from "./image.js";
+import { TYPES, convert, cutOut, cutSubject, draw, encode, findSubject, fitUnder, openPicture } from "./image.js";
 
 const $ = (id) => document.getElementById(id);
 const t = (k, v) => chrome.i18n.getMessage(k, v == null ? undefined : [String(v)]) || k;
@@ -26,7 +26,7 @@ let turn = 0; // newer work cancels older work
 let shown = null;
 const opt = {
   format: "jpg", limit: "200", other: "300", smallAs: null, behind: "none", colour: "#3ec25f",
-  w: 0, h: 0, level: "medium", pages: "", pagesAs: "jpg",
+  w: 0, h: 0, level: "light", pages: "", pagesAs: "jpg",
 };
 
 const TABS = {
@@ -303,6 +303,7 @@ function options() {
 // ---------- doing the work ----------
 const jobs = {
   async format() {
+    if (file.type === opt.format) return { blob: file.blob, name: `${file.name}.${opt.format}`, view: file.blob, note: t("same") };
     const blob = await convert(file.pic, opt.format);
     return { blob, name: `${file.name}.${opt.format}`, view: opt.format === "pdf" ? null : blob, note: file.moving && t("moving") };
   },
@@ -314,15 +315,16 @@ const jobs = {
     return { blob: r.blob, view: r.blob, name: `${file.name}-small.${opt.smallAs}`, note: r.w < file.pic.w ? t("shrunk", `${r.w} × ${r.h}`) : file.moving && t("moving") };
   },
   async bg() {
-    if (!file.mask) busy(t("cutting"));
+    if (!file.cut) busy(t("cutting"));
     const f = file;
-    f.mask ??= await findSubject(f.pic);
+    f.cut ??= cutSubject(f.pic, await findSubject(f.pic));
     const fill = { none: null, white: "#fff", colour: opt.colour }[opt.behind];
-    const blob = await cutOut(f.pic, f.mask, fill);
+    const blob = await cutOut(f.cut, fill);
     return { blob, view: blob, clear: !fill, compare: true, name: `${f.name}-no-background.${fill ? "jpg" : "png"}` };
   },
   async size() {
     const ext = file.type === "png" || file.type === "webp" ? file.type : file.pic.alpha ? "png" : "jpg";
+    if (opt.w === file.pic.w && opt.h === file.pic.h && ext === file.type) return { blob: file.blob, view: file.blob, name: `${file.name}.${ext}`, note: t("same") };
     const blob = await encode(draw(file.pic.img, file.pic.w, file.pic.h, opt.w, opt.h, ext === "jpg" ? "#fff" : null), ext);
     return { blob, view: blob, name: `${file.name}-${opt.w}x${opt.h}.${ext}` };
   },
@@ -340,8 +342,8 @@ const jobs = {
     for (const n of list) {
       if (stop()) return;
       busy(`${t("working")} ${made.length + 1}/${list.length}`);
-      const c = await file.m.pageToCanvas(file.pdf, n, 150 / 72);
-      made.push([n, await new Promise((r) => c.toBlob(r, TYPES[opt.pagesAs], 0.9))]);
+      const c = await file.m.pageToCanvas(file.pdf, n, 200 / 72);
+      made.push([n, await new Promise((r) => c.toBlob(r, TYPES[opt.pagesAs], list.length > 40 ? 0.95 : 1))]);
     }
     if (made.length === 1) return { blob: made[0][1], page: list[0], name: `${file.name}-${made[0][0]}.${opt.pagesAs}` };
     const { zipSync } = await import("fflate");

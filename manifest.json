@@ -3,7 +3,7 @@
   "name": "__MSG_name__",
   "short_name": "To_olT",
   "description": "__MSG_desc__",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "default_locale": "en",
   "minimum_chrome_version": "118",
   "homepage_url": "https://toolt.sdxrnx.xyz",
